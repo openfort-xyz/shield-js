@@ -9,7 +9,9 @@ ShieldJS is a TypeScript library for interacting with the Openfort Shield API. I
 
 ## Installation
 
-To use ShieldJS in your project, install it via npm or pnpm:
+ShieldJS uses the global `fetch` and `Headers` APIs. For runtimes without them, install a Fetch API polyfill before making requests.
+
+Install the package with pnpm.
 ```bash
 pnpm add @openfort/shield-js
 ```
