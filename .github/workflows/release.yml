@@ -39,6 +39,7 @@ jobs:
       - name: Publish to GitHub Packages
         uses: changesets/action@v1.9.0
         with:
+          commitMode: github-api
           createGithubReleases: ${{ github.ref == 'refs/heads/main' }}
           publish: pnpm changeset:publish
           version: pnpm changeset:version
