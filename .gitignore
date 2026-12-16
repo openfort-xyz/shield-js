@@ -17,3 +17,5 @@
 !src/**/*
 !.github/
 !.github/**/*
+!test/
+!test/*.test.cjs

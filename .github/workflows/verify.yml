@@ -40,5 +40,5 @@ jobs:
       - name: Code check (Biome)
         run: pnpm biome check
 
-      - name: Build project
-        run: pnpm build
+      - name: Build and test the package
+        run: pnpm test
