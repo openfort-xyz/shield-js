@@ -8,7 +8,7 @@
 !package.json
 !pnpm-workspace.yaml
 !tsconfig.json
-!.changeset/
+!.changeset
 !.changeset/**/*
 !README.md
 !biome.json
